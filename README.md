@@ -9,6 +9,9 @@ Live-preview server for Markdown, like `live-server` but for `.md` — built wit
 ```bash
 cd markdown-live-server
 bun install
+bun link
+# After link you can directly run globally
+mdlive (From anywhere in the terminal)
 ```
 
 ## Run
