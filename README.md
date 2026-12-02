@@ -1,5 +1,7 @@
 # markdown-live-server
 
+![Vibe-Coded](https://img.shields.io/badge/Pure-vibe%20coded-FFD60A?style=for-the-badge&labelColor=222)
+
 Live-preview server for Markdown, like `live-server` but for `.md` — built with **Bun**.
 
 ## Setup
