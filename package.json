@@ -1,0 +1,16 @@
+{
+  "name": "mdlive",
+  "version": "1.0.0",
+  "description": "Live-preview markdown server like live-server but for markdown (Bun)",
+  "type": "module",
+  "scripts": {
+    "start": "bun run server.ts",
+    "dev": "bun --hot run server.ts"
+  },
+  "bin": {
+    "mdlive": "./bin.js"
+  },
+  "dependencies": {
+    "marked": "^15.0.0"
+  }
+}
